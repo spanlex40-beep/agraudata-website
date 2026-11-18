@@ -23,13 +23,13 @@ function ImagePlaceholder({ label }: { label: string }) {
 const benefits = [
   {
     title: 'Cuadrante en 5 minutos',
-    desc: 'Creas la semana desde cero o duplicas la anterior. Sin papel, sin Excel, sin errores.',
+    desc: 'Creas la semana desde cero o duplicas la anterior, con apoyo de IA si quieres. Un tercio del tiempo de siempre. Sin papel, sin Excel, sin errores.',
     image: 'Imagen: cuadrante en papel lleno de correcciones vs pantalla limpia del programa',
   },
   {
-    title: 'Ves quién trabaja y cuánto cuesta',
-    desc: 'Horas por empleado, coste estimado por turno. El gasto de personal deja de ser un misterio.',
-    image: 'Imagen: resumen de horas y costes de personal — tabla limpia con datos claros',
+    title: 'Plantilla del año y quién libra',
+    desc: 'Planificas la plantilla de todo el año. Guarda los datos y las estadísticas de cada empleado: nadie podrá decir que nunca libró un fin de semana.',
+    image: 'Imagen: estadística de fines de semana libres por empleado — tabla limpia con datos claros',
   },
   {
     title: 'Sin conflictos, sin llamadas',
